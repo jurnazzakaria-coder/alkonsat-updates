@@ -1,7 +1,7 @@
 {
-  "versionCode": 43,
-  "versionName": "2.3.15",
-  "apkUrl": "https://github.com/jurnazzakaria-coder/alkonsat-updates/releases/download/v2.3.15/alkonsat-v2.3.15-release.apk",
-  "notesAr": "إضافة نظام التحديث التلقائي من داخل التطبيق وتحسينات عامة",
-  "notesEn": "Added In-App OTA updates and general improvements"
+  "versionCode": 44,
+  "versionName": "2.3.16",
+  "apkUrl": "https://github.com/jurnazzakaria-coder/alkonsat-updates/releases/download/v2.3.16/alkonsat-v2.3.16-release.apk",
+  "notesAr": "تحسين دقة وأبعاد صور قنوات الشاشة الرئيسية للتلفاز، حل هبوط الفريمات، وإضافة قناة أحدث الأفلام والمسلسلات (3 قنوات).",
+  "notesEn": "Fixed blurry/cropped TV Home Screen cards and launcher frame drops, deduplicated live logos, and added Latest Movies & Series channel (3 TV Home channels)."
 }
