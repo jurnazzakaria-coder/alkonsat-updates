@@ -1,7 +1,7 @@
 {
-  "versionCode": 44,
-  "versionName": "2.3.16",
-  "apkUrl": "https://github.com/jurnazzakaria-coder/alkonsat-updates/releases/download/v2.3.16/alkonsat-v2.3.16-release.apk",
-  "notesAr": "تحسين دقة وأبعاد صور قنوات الشاشة الرئيسية للتلفاز، حل هبوط الفريمات، وإضافة قناة أحدث الأفلام والمسلسلات (3 قنوات).",
-  "notesEn": "Fixed blurry/cropped TV Home Screen cards and launcher frame drops, deduplicated live logos, and added Latest Movies & Series channel (3 TV Home channels)."
+  "versionCode": 45,
+  "versionName": "2.3.17",
+  "apkUrl": "https://github.com/jurnazzakaria-coder/alkonsat-updates/releases/download/v2.3.17/alkonsat-v2.3.17-release.apk",
+  "notesAr": "تحسين سلاسة التمرير للأسفل على شاشات TCL، إصلاح التنقل بين السيرفرات في التبديل السريع، وتحريك أسماء الباقات الطويلة تلقائياً عند التحديد.",
+  "notesEn": "Smoother downward scrolling on TCL TVs, fixed Left-key closing drawer in Quick Server Switch, and added smooth marquee scrolling for long category names."
 }
