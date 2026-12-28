@@ -1,7 +1,7 @@
 {
-  "versionCode": 46,
-  "versionName": "2.3.18",
-  "apkUrl": "https://github.com/jurnazzakaria-coder/alkonsat-updates/releases/download/v2.3.18/alkonsat-v2.3.18-release.apk",
-  "notesAr": "إصلاح جذري لألوان أفلام 4K Dolby Vision (5/7/8) في ExoPlayer 4K Pro، إنهاء تقطيع 4K في MPV Cinema وتفعيل libplacebo، وتنظيف أخطاء المشغّل.",
-  "notesEn": "Root fix for 4K Dolby Vision (Profile 5/7/8) colors in ExoPlayer 4K Pro, fixed 4K 2160p stutter in MPV Cinema with zero-copy mediacodec + gpu-next libplacebo, and player lifecycle bug cleanup."
+  "versionCode": 47,
+  "versionName": "2.3.19",
+  "apkUrl": "https://github.com/jurnazzakaria-coder/alkonsat-updates/releases/download/v2.3.19/alkonsat-v2.3.19-release.apk",
+  "notesAr": "إصلاح مشكلة عدم ظهور حلقات بعض المسلسلات على سيرفرات Xtream/PHP، عرض الحلقات فوراً دون انتظار TMDB، دعم استرجاع معرفات المسلسلات المحدّثة تلقائياً، وإضافة زري إعادة المحاولة وتحديث القائمة.",
+  "notesEn": "Fixed missing series episodes on PHP Xtream servers (empty info arrays & associative season objects), instant episode rendering independent of TMDB, automatic stale series ID recovery, and Retry / Refresh Playlist actions."
 }
