@@ -1,7 +1,7 @@
 {
-  "versionCode": 47,
-  "versionName": "2.3.19",
-  "apkUrl": "https://github.com/jurnazzakaria-coder/alkonsat-updates/releases/download/v2.3.19/alkonsat-v2.3.19-release.apk",
-  "notesAr": "إصلاح مشكلة عدم ظهور حلقات بعض المسلسلات على سيرفرات Xtream/PHP، عرض الحلقات فوراً دون انتظار TMDB، دعم استرجاع معرفات المسلسلات المحدّثة تلقائياً، وإضافة زري إعادة المحاولة وتحديث القائمة.",
-  "notesEn": "Fixed missing series episodes on PHP Xtream servers (empty info arrays & associative season objects), instant episode rendering independent of TMDB, automatic stale series ID recovery, and Retry / Refresh Playlist actions."
+  "versionCode": 48,
+  "versionName": "2.3.20",
+  "apkUrl": "https://github.com/jurnazzakaria-coder/alkonsat-updates/releases/download/v2.3.20/alkonsat-v2.3.20-release.apk",
+  "notesAr": "تبديل فوري بين القوائم بدون إعادة تشغيل، خيار مصدر المعلومات (المزوّد افتراضياً أو TMDB بمفتاح API)، تقليب قنوات سلس بـ CH+/CH- مع إظهار اسم القناة فقط بدل الشاشة السوداء، وإصلاح رعشة شاشة TCL عند إضافة بروفايل.",
+  "notesEn": "Instant playlist switching without restart, Provider (default) vs TMDB metadata source toggle, smooth CH+/CH- zapping with minimal channel name banner and last-frame hold, and TCL TV Add Profile flicker fix."
 }
