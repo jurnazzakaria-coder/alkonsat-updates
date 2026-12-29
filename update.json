@@ -1,8 +1,7 @@
-
 {
-  "versionCode": 50,
-  "versionName": "2.3.22",
-  "apkUrl": "https://github.com/jurnazzakaria-coder/alkonsat-updates/releases/download/v2.3.22/alkonsat-v2.3.22-release.apk",
-  "notesAr": "• إزالة مشغل MPV بالكامل وتقليص حجم التطبيق من 48MB إلى 6MB مع الحفاظ الكامل على قوة ExoPlayer 4K Pro وصوت FFmpeg\n• تفعيل صور الممثلين بدون API عبر IMDb وTVMaze وويكيبيديا (دعم الأسماء التركية والعربية والعالمية)\n• إصلاحات استقرار شاملة للتنقل السريع بين القنوات وحفظ موضع المشاهدة وتقسيم أسماء الممثلين بالفاصلة العربية",
-  "notesEn": "• Completely removed MPV (APK reduced from 48MB to 6MB) while keeping full ExoPlayer 4K Pro & FFmpeg Dolby/DTS audio\n• Upgraded keyless actor portraits via IMDb, TVMaze & Wikipedia (supports Turkish, Arabic & international casts)\n• Full stability audit fixes for Live TV zapping, instant resume progress saving, and Arabic cast parsing"
+  "versionCode": 51,
+  "versionName": "2.3.23",
+  "apkUrl": "https://github.com/jurnazzakaria-coder/alkonsat-updates/releases/download/v2.3.23/alkonsat-v2.3.23-release.apk",
+  "notesAr": "• تسريع تحديث المكتبة 4–6 مرات عبر الكتابة الآمنة في معاملة واحدة وتفعيل إعادة المحاولة التلقائية لمنع نقصان الأفلام والمسلسلات\n• دعم category_ids والتحميل التلقائي السلس أثناء التصفح في القنوات والأفلام والمسلسلات\n• عرض أفلام ومسلسلات الممثل المتوفرة على سيرفرك تلقائياً بدون مفتاح API عبر Wikidata وTVMaze",
+  "notesEn": "• 4x–6x faster atomic catalog sync with single-transaction writes and automatic retry so no movies or series are truncated\n• Added category_ids fallback and seamless auto-pagination while browsing Live TV, Movies & Series\n• Enabled keyless actor filmography matching (Wikidata + TVMaze) to show an actor's movies & series on your server without an API key"
 }
