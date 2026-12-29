@@ -1,7 +1,8 @@
+
 {
-  "versionCode": 49,
-  "versionName": "2.3.21",
-  "apkUrl": "https://github.com/jurnazzakaria-coder/alkonsat-updates/releases/download/v2.3.21/alkonsat-v2.3.21-release.apk",
-  "notesAr": "إصلاح تقطيع مشغّل MPV على قنوات وأفلام 1080p و4K مع الإبقاء على ExoPlayer كما هو، وإضافة عرض صور الممثلين تلقائياً في وضع المزوّد (الافتراضي) عبر Wikipedia مع كاش محلي سريع.",
-  "notesEn": "Fixed MPV playback stutter on 1080p & 4K Live/VOD (lightweight hardware vo=gpu pipeline, ExoPlayer untouched) and added automatic keyless Wikipedia actor portraits with 30-day local caching in Provider default mode."
+  "versionCode": 50,
+  "versionName": "2.3.22",
+  "apkUrl": "https://github.com/jurnazzakaria-coder/alkonsat-updates/releases/download/v2.3.22/alkonsat-v2.3.22-release.apk",
+  "notesAr": "• إزالة مشغل MPV بالكامل وتقليص حجم التطبيق من 48MB إلى 6MB مع الحفاظ الكامل على قوة ExoPlayer 4K Pro وصوت FFmpeg\n• تفعيل صور الممثلين بدون API عبر IMDb وTVMaze وويكيبيديا (دعم الأسماء التركية والعربية والعالمية)\n• إصلاحات استقرار شاملة للتنقل السريع بين القنوات وحفظ موضع المشاهدة وتقسيم أسماء الممثلين بالفاصلة العربية",
+  "notesEn": "• Completely removed MPV (APK reduced from 48MB to 6MB) while keeping full ExoPlayer 4K Pro & FFmpeg Dolby/DTS audio\n• Upgraded keyless actor portraits via IMDb, TVMaze & Wikipedia (supports Turkish, Arabic & international casts)\n• Full stability audit fixes for Live TV zapping, instant resume progress saving, and Arabic cast parsing"
 }
