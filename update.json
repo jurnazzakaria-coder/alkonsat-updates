@@ -1,7 +1,7 @@
 {
-  "versionCode": 48,
-  "versionName": "2.3.20",
-  "apkUrl": "https://github.com/jurnazzakaria-coder/alkonsat-updates/releases/download/v2.3.20/alkonsat-v2.3.20-release.apk",
-  "notesAr": "تبديل فوري بين القوائم بدون إعادة تشغيل، خيار مصدر المعلومات (المزوّد افتراضياً أو TMDB بمفتاح API)، تقليب قنوات سلس بـ CH+/CH- مع إظهار اسم القناة فقط بدل الشاشة السوداء، وإصلاح رعشة شاشة TCL عند إضافة بروفايل.",
-  "notesEn": "Instant playlist switching without restart, Provider (default) vs TMDB metadata source toggle, smooth CH+/CH- zapping with minimal channel name banner and last-frame hold, and TCL TV Add Profile flicker fix."
+  "versionCode": 49,
+  "versionName": "2.3.21",
+  "apkUrl": "https://github.com/jurnazzakaria-coder/alkonsat-updates/releases/download/v2.3.21/alkonsat-v2.3.21-release.apk",
+  "notesAr": "إصلاح تقطيع مشغّل MPV على قنوات وأفلام 1080p و4K مع الإبقاء على ExoPlayer كما هو، وإضافة عرض صور الممثلين تلقائياً في وضع المزوّد (الافتراضي) عبر Wikipedia مع كاش محلي سريع.",
+  "notesEn": "Fixed MPV playback stutter on 1080p & 4K Live/VOD (lightweight hardware vo=gpu pipeline, ExoPlayer untouched) and added automatic keyless Wikipedia actor portraits with 30-day local caching in Provider default mode."
 }
