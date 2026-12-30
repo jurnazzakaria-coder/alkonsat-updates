@@ -1,7 +1,7 @@
 {
-  "versionCode": 52,
-  "versionName": "2.3.24",
-  "apkUrl": "https://github.com/jurnazzakaria-coder/alkonsat-updates/releases/download/v2.3.24/alkonsat-v2.3.24-release.apk",
-  "notesAr": "• إظهار اسم المستخدم (Username) بجانب تاريخ الاشتراك في بطاقة الحساب والإعدادات.\n• ميزة المزامنة المنزلية التلقائية المشفّرة (Local Home Sync) عبر نفس شبكة Wi-Fi برمز منزل مشترك لمزامنة المفضلة ومتابعة المشاهدة (مع خيار تضمين القوائم).\n• إضافة تأكيد قبل التنزيل + اختيار مكان التخزين (ذاكرة داخلية / USB / هارديسك خارجي) من الإعدادات + تجميل أزرار صفحة الأفلام والمسلسلات.",
-  "notesEn": "• Display Xtream Username alongside subscription expiry on account cards and in Settings.\n• Encrypted Automatic Local Home Sync over same Wi-Fi/LAN with a shared Home PIN for Favorites & Continue Watching (plus optional Playlists toggle).\n• Added download confirmation dialog, Internal / USB / External HDD storage picker in Settings, and a sleek redesigned Movie & Series action bar."
+  "versionCode": 54,
+  "versionName": "2.3.26",
+  "apkUrl": "https://github.com/jurnazzakaria-coder/alkonsat-updates/releases/download/v2.3.26/alkonsat-v2.3.26-release.apk",
+  "notesAr": "• تطوير المزامنة المنزلية بنظام (آخر تعديل يفوز): حذف المفضلة أو البلاي ليست أو إزالة قفل قسم يُسجَّل زمنياً وينتشر تلقائياً على جميع الشاشات بدون رجوع المحذوف.\n• إضافة خيار اتجاه المزامنة لكل جهاز في الإعدادات: ثنائي (الأحدث يفوز) / إرسال فقط (رئيسي) / استقبال فقط (تابع).\n• مزامنة فورية تلقائية خلال ثوانٍ بعد أي إضافة أو حذف.",
+  "notesEn": "• Upgraded Home Auto-Sync to Last-Write-Wins with deletion tombstones: deleting Favorites, Playlists, or Unlocked Categories now propagates cleanly across all synced screens and never resurrects.\n• Added per-device Sync Direction selector in Settings: Two-Way (Latest Wins), Send Only (Master), and Receive Only.\n• Automatic instant background push within seconds after any local addition or deletion."
 }
