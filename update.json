@@ -1,7 +1,8 @@
+
 {
-  "versionCode": 54,
-  "versionName": "2.3.26",
-  "apkUrl": "https://github.com/jurnazzakaria-coder/alkonsat-updates/releases/download/v2.3.26/alkonsat-v2.3.26-release.apk",
-  "notesAr": "• تطوير المزامنة المنزلية بنظام (آخر تعديل يفوز): حذف المفضلة أو البلاي ليست أو إزالة قفل قسم يُسجَّل زمنياً وينتشر تلقائياً على جميع الشاشات بدون رجوع المحذوف.\n• إضافة خيار اتجاه المزامنة لكل جهاز في الإعدادات: ثنائي (الأحدث يفوز) / إرسال فقط (رئيسي) / استقبال فقط (تابع).\n• مزامنة فورية تلقائية خلال ثوانٍ بعد أي إضافة أو حذف.",
-  "notesEn": "• Upgraded Home Auto-Sync to Last-Write-Wins with deletion tombstones: deleting Favorites, Playlists, or Unlocked Categories now propagates cleanly across all synced screens and never resurrects.\n• Added per-device Sync Direction selector in Settings: Two-Way (Latest Wins), Send Only (Master), and Receive Only.\n• Automatic instant background push within seconds after any local addition or deletion."
+  "versionCode": 55,
+  "versionName": "2.3.27",
+  "apkUrl": "https://github.com/jurnazzakaria-coder/alkonsat-updates/releases/download/v2.3.27/alkonsat-v2.3.27-release.apk",
+  "notesAr": "• تحسين اختيار دقة الشاشة ومعدل التحديث: الحفاظ تلقائياً على أعلى دقة مدعومة (4K 3840×2160 على 60Hz) ومنع النزول إلى 1080p مع الحفاظ على كامل السلاسة.",
+  "notesEn": "• Improved display mode selection: automatically prioritizes the highest supported resolution at 60Hz (keeping 4K 3840×2160@60Hz without dropping to 1080p) while preserving smooth 60fps navigation."
 }
