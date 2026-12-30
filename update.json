@@ -1,7 +1,7 @@
 {
-  "versionCode": 51,
-  "versionName": "2.3.23",
-  "apkUrl": "https://github.com/jurnazzakaria-coder/alkonsat-updates/releases/download/v2.3.23/alkonsat-v2.3.23-release.apk",
-  "notesAr": "• تسريع تحديث المكتبة 4–6 مرات عبر الكتابة الآمنة في معاملة واحدة وتفعيل إعادة المحاولة التلقائية لمنع نقصان الأفلام والمسلسلات\n• دعم category_ids والتحميل التلقائي السلس أثناء التصفح في القنوات والأفلام والمسلسلات\n• عرض أفلام ومسلسلات الممثل المتوفرة على سيرفرك تلقائياً بدون مفتاح API عبر Wikidata وTVMaze",
-  "notesEn": "• 4x–6x faster atomic catalog sync with single-transaction writes and automatic retry so no movies or series are truncated\n• Added category_ids fallback and seamless auto-pagination while browsing Live TV, Movies & Series\n• Enabled keyless actor filmography matching (Wikidata + TVMaze) to show an actor's movies & series on your server without an API key"
+  "versionCode": 52,
+  "versionName": "2.3.24",
+  "apkUrl": "https://github.com/jurnazzakaria-coder/alkonsat-updates/releases/download/v2.3.24/alkonsat-v2.3.24-release.apk",
+  "notesAr": "• إظهار اسم المستخدم (Username) بجانب تاريخ الاشتراك في بطاقة الحساب والإعدادات.\n• ميزة المزامنة المنزلية التلقائية المشفّرة (Local Home Sync) عبر نفس شبكة Wi-Fi برمز منزل مشترك لمزامنة المفضلة ومتابعة المشاهدة (مع خيار تضمين القوائم).\n• إضافة تأكيد قبل التنزيل + اختيار مكان التخزين (ذاكرة داخلية / USB / هارديسك خارجي) من الإعدادات + تجميل أزرار صفحة الأفلام والمسلسلات.",
+  "notesEn": "• Display Xtream Username alongside subscription expiry on account cards and in Settings.\n• Encrypted Automatic Local Home Sync over same Wi-Fi/LAN with a shared Home PIN for Favorites & Continue Watching (plus optional Playlists toggle).\n• Added download confirmation dialog, Internal / USB / External HDD storage picker in Settings, and a sleek redesigned Movie & Series action bar."
 }
