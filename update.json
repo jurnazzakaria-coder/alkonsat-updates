@@ -1,7 +1,7 @@
 {
-  "versionCode": 56,
-  "versionName": "2.3.28",
-  "apkUrl": "https://github.com/jurnazzakaria-coder/alkonsat-updates/releases/download/v2.3.28/alkonsat-v2.3.28-release.apk",
-  "notesAr": "• تفعيل وضع بروفايل الأطفال (Kids Mode) بالكامل: إخفاء جميع قنوات وأفلام ومسلسلات الكبار من الرئيسية واللايف والأفلام والمسلسلات والبحث وعرض محتوى الأطفال فقط.\n• اختيار الفئة العمرية للأطفال (1–9 أو 1–15 سنة) وإدارة وتخصيص أقسام الأطفال يدوياً من الإعدادات.\n• إبقاء البروفايلات بدون PIN افتراضياً مع إمكانية إضافة أو إزالة رمز PIN اختياري لبروفايل Main من شاشة إدارة البروفايلات.",
-  "notesEn": "• Full Kids Profile filtering across Home, Live TV, Movies, Series, Search, and Actor filmography — hides all non-kids content automatically.\n• Added Kids Age Tiers (1–9 and 1–15) plus a parent Kids Category Manager in Settings.\n• Profiles stay PIN-free by default, with easy optional PIN setup/removal for Main via Manage Profiles."
+  "versionCode": 58,
+  "versionName": "2.3.30",
+  "apkUrl": "https://drive.google.com/uc?export=download&id=1zqa8FpSolQ6gl6YyiUHj5n4ruxPlmF99",
+  "notesAr": "• تطوير وضع العرض Grid بالكامل (الأفلام والمسلسلات) بتصميم ثلاثي: قائمة الأقسام الثابتة + شبكة 4 أعمدة مع بحث وفرز + لوحة معاينة حية بالخلفية والمدة والتصنيف والقصة وصور الممثلين الدائرية.\n• الإبقاء على وضعي Cinematic وBackdrop وباقي الواجهات بدون أي تغيير مع سلاسة 60fps.",
+  "notesEn": "• Redesigned Grid view mode (Movies & Series) with a 3-pane TV layout: persistent categories rail, 4-column poster grid with inline search & sort, and a live side preview panel with backdrop, runtime, cyan genres, plot, and circular cast portraits.\n• Cinematic, Backdrop, and all other screens remain unchanged at 60fps."
 }
