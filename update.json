@@ -1,7 +1,6 @@
 {
-  "versionCode": 60,
-  "versionName": "2.3.32",
-  "apkUrl": "https://github.com/jurnazzakaria-coder/alkonsat-updates/releases/download/v2.3.32/alkonsat-v2.3.32-release.apk",
-  "notesAr": "• إصلاح مشكلة Source error في المسلسلات والأفلام باعتماد رابط السيرفر الرسمي وتوافق كامل مع سيرفرات HTTPS/HTTP2.\n• تدوير تلقائي لـ User-Agent قياسي وتجربة الرابط أو الامتداد البديل تلقائياً عند تعذّر التشغيل.\n• إظهار سبب الخطأ الحقيقي (مثل HTTP 403/404) بدلاً من رسالة عامة.",
-  "notesEn": "• Fixed Series & VOD Source error by prioritizing official Xtream stream URLs and ensuring full HTTPS/HTTP2 CDN compatibility.\n• Added automatic player User-Agent rotation plus silent fallback URL / container extension retry.\n• Displays exact HTTP/network error causes instead of generic Source error."
+  "versionCode": 61,
+  "versionName": "2.3.33",
+  "apkUrl": "https://github.com/jurnazzakaria-coder/alkonsat-updates/releases/download/v2.3.33/alkonsat-v2.3.33-release.apk",
+  "releaseNotes": "تشغيل فوري للأفلام والمسلسلات بدون محاولات فشل ظاهرة، مع حفظ تلقائي لأفضل إعداد تشغيل لكل سيرفر."
 }
