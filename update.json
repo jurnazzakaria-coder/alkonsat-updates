@@ -1,8 +1,7 @@
-
 {
-  "versionCode": 55,
-  "versionName": "2.3.27",
-  "apkUrl": "https://github.com/jurnazzakaria-coder/alkonsat-updates/releases/download/v2.3.27/alkonsat-v2.3.27-release.apk",
-  "notesAr": "• تحسين اختيار دقة الشاشة ومعدل التحديث: الحفاظ تلقائياً على أعلى دقة مدعومة (4K 3840×2160 على 60Hz) ومنع النزول إلى 1080p مع الحفاظ على كامل السلاسة.",
-  "notesEn": "• Improved display mode selection: automatically prioritizes the highest supported resolution at 60Hz (keeping 4K 3840×2160@60Hz without dropping to 1080p) while preserving smooth 60fps navigation."
+  "versionCode": 56,
+  "versionName": "2.3.28",
+  "apkUrl": "https://github.com/jurnazzakaria-coder/alkonsat-updates/releases/download/v2.3.28/alkonsat-v2.3.28-release.apk",
+  "notesAr": "• تفعيل وضع بروفايل الأطفال (Kids Mode) بالكامل: إخفاء جميع قنوات وأفلام ومسلسلات الكبار من الرئيسية واللايف والأفلام والمسلسلات والبحث وعرض محتوى الأطفال فقط.\n• اختيار الفئة العمرية للأطفال (1–9 أو 1–15 سنة) وإدارة وتخصيص أقسام الأطفال يدوياً من الإعدادات.\n• إبقاء البروفايلات بدون PIN افتراضياً مع إمكانية إضافة أو إزالة رمز PIN اختياري لبروفايل Main من شاشة إدارة البروفايلات.",
+  "notesEn": "• Full Kids Profile filtering across Home, Live TV, Movies, Series, Search, and Actor filmography — hides all non-kids content automatically.\n• Added Kids Age Tiers (1–9 and 1–15) plus a parent Kids Category Manager in Settings.\n• Profiles stay PIN-free by default, with easy optional PIN setup/removal for Main via Manage Profiles."
 }
