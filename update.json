@@ -1,7 +1,7 @@
 {
-  "versionCode": 59,
-  "versionName": "2.3.31",
-  "apkUrl": "https://github.com/jurnazzakaria-coder/alkonsat-updates/releases/download/v2.3.31/alkonsat-v2.3.31-release.apk",
-  "notesAr": "• إضافة قسم السجل (History) مباشرة تحت الكل (All) داخل البث المباشر والأفلام والمسلسلات (آخر 50 عنصر لكل قسم).\n• يعمل في جميع أوضاع العرض (Grid و Cinematic و Backdrop) ومنفصل لكل بروفايل.\n• تسجيل فوري عند التشغيل مع خيارات إزالة عنصر أو مسح سجل القسم بالضغط المطوّل (Hold OK).",
-  "notesEn": "• Added Watch History right under All in Live TV, Movies, and Series (up to 50 recent items per section).\n• Works across Grid, Cinematic, and Backdrop views with per-profile isolation.\n• Instant playback logging plus Hold OK menu to remove an item or clear section history."
+  "versionCode": 60,
+  "versionName": "2.3.32",
+  "apkUrl": "https://github.com/jurnazzakaria-coder/alkonsat-updates/releases/download/v2.3.32/alkonsat-v2.3.32-release.apk",
+  "notesAr": "• إصلاح مشكلة Source error في المسلسلات والأفلام باعتماد رابط السيرفر الرسمي وتوافق كامل مع سيرفرات HTTPS/HTTP2.\n• تدوير تلقائي لـ User-Agent قياسي وتجربة الرابط أو الامتداد البديل تلقائياً عند تعذّر التشغيل.\n• إظهار سبب الخطأ الحقيقي (مثل HTTP 403/404) بدلاً من رسالة عامة.",
+  "notesEn": "• Fixed Series & VOD Source error by prioritizing official Xtream stream URLs and ensuring full HTTPS/HTTP2 CDN compatibility.\n• Added automatic player User-Agent rotation plus silent fallback URL / container extension retry.\n• Displays exact HTTP/network error causes instead of generic Source error."
 }
