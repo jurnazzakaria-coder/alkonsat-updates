@@ -1,7 +1,7 @@
 {
-  "versionCode": 58,
-  "versionName": "2.3.30",
-  "apkUrl": "https://github.com/jurnazzakaria-coder/alkonsat-updates/releases/download/v2.3.30/alkonsat-v2.3.30-release.apk",
-  "notesAr": "• تطوير وضع العرض Grid بالكامل (الأفلام والمسلسلات) بتصميم ثلاثي: قائمة الأقسام الثابتة + شبكة 4 أعمدة مع بحث وفرز + لوحة معاينة حية بالخلفية والمدة والتصنيف والقصة وصور الممثلين الدائرية.\n• الإبقاء على وضعي Cinematic وBackdrop وباقي الواجهات بدون أي تغيير مع سلاسة 60fps.",
-  "notesEn": "• Redesigned Grid view mode (Movies & Series) with a 3-pane TV layout: persistent categories rail, 4-column poster grid with inline search & sort, and a live side preview panel with backdrop, runtime, cyan genres, plot, and circular cast portraits.\n• Cinematic, Backdrop, and all other screens remain unchanged at 60fps."
+  "versionCode": 59,
+  "versionName": "2.3.31",
+  "apkUrl": "https://github.com/jurnazzakaria-coder/alkonsat-updates/releases/download/v2.3.31/alkonsat-v2.3.31-release.apk",
+  "notesAr": "• إضافة قسم السجل (History) مباشرة تحت الكل (All) داخل البث المباشر والأفلام والمسلسلات (آخر 50 عنصر لكل قسم).\n• يعمل في جميع أوضاع العرض (Grid و Cinematic و Backdrop) ومنفصل لكل بروفايل.\n• تسجيل فوري عند التشغيل مع خيارات إزالة عنصر أو مسح سجل القسم بالضغط المطوّل (Hold OK).",
+  "notesEn": "• Added Watch History right under All in Live TV, Movies, and Series (up to 50 recent items per section).\n• Works across Grid, Cinematic, and Backdrop views with per-profile isolation.\n• Instant playback logging plus Hold OK menu to remove an item or clear section history."
 }
